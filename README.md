@@ -23,7 +23,7 @@
 
 ## 🚀 Featured Projects
 
-### 🧭 [AgentDiff](https://github.com/Svkayy/agentdiff) &nbsp;·&nbsp; <sub>*capstone*</sub>
+### 🧭 [AgentDiff](https://github.com/Svkayy/agentdiff) &nbsp;·&nbsp; 
 **Behavioral regression testing for Python AI-agent systems — any LLM provider, any framework, none required.**
 
 When you change an agent's prompts, model, or routing code, the output often still *looks* fine while the **internal behavior silently shifts**. AgentDiff captures **every** LLM call at the transport layer and maps each behavioral delta back to the **exact code or prompt change** that caused it.
