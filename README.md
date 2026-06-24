@@ -1,4 +1,4 @@
-<h1 align="center">Sandeep Vinay Senthil Kumar</h1>
+<h1 align="center">Sandeep Vinay</h1>
 
 <p align="center">
   <b>Computer Science + Machine Learning @ Carnegie Mellon</b><br/>
