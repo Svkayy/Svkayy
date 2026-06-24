@@ -23,14 +23,14 @@
 
 ## 🚀 Featured Projects
 
-### 🧭 AgentDiff &nbsp;·&nbsp; <sub>*capstone*</sub>
+### 🧭 [AgentDiff](https://github.com/Svkayy/agentdiff) &nbsp;·&nbsp; <sub>*capstone*</sub>
 **Behavioral regression testing for Python AI-agent systems — any LLM provider, any framework, none required.**
 
 When you change an agent's prompts, model, or routing code, the output often still *looks* fine while the **internal behavior silently shifts**. AgentDiff captures **every** LLM call at the transport layer and maps each behavioral delta back to the **exact code or prompt change** that caused it.
 
 `Python` · `HTTP-level capture` · `SQLite` · `deterministic git-diff causal engine` · `React + TypeScript dashboard`
 
-> 🚧 **Launching soon** — polished dashboard + full demo in the works.
+<a href="https://github.com/Svkayy/agentdiff"><img src="https://raw.githubusercontent.com/Svkayy/agentdiff/main/docs/demo/hero.gif" width="560" alt="AgentDiff dashboard — a sub-agent silently stopped firing while traditional output-eval still passes"/></a>
 
 ---
 
