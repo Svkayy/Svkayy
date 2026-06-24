@@ -82,3 +82,5 @@ Live camera feed → **YOLOv8 detection → DINOv2 zone localization → per-zon
 ## 🤝 Connect
 
 📫 &nbsp;**sandeepvinay.sk@gmail.com** &nbsp;·&nbsp; 💼 &nbsp;[LinkedIn](https://www.linkedin.com/in/REPLACE-ME) &nbsp;·&nbsp; 🔬 &nbsp;[CMU Auton Lab](https://autonlab.org)
+
+<!-- profile -->
