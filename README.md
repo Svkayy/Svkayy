@@ -71,15 +71,6 @@ Live camera feed → **YOLOv8 detection → DINOv2 zone localization → per-zon
 
 ---
 
-## 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Svkayy&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Svkayy&layout=compact&hide_border=true&theme=tokyonight&langs_count=8"/>
-</p>
-
----
-
 ## 🤝 Connect
 
 📫 &nbsp;**sandeepvinay03@gmail.com** &nbsp;·&nbsp; 💼 &nbsp;[linkedin.com/in/sandeepvinay-sk](https://www.linkedin.com/in/sandeepvinay-sk) &nbsp;·&nbsp; 🔬 &nbsp;[CMU Auton Lab](https://autonlab.org)
